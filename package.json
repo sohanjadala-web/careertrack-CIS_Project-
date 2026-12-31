@@ -1,0 +1,17 @@
+{
+  "name": "careertrack-internship-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloud-based Internship and Industrial Training Management System (CareerTrack) built on React, TypeScript, AWS Lambda, API Gateway, RDS MySQL, S3, Cognito, SES, and SNS.",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev": "node scripts/dev.mjs",
+    "build:backend": "npm run build --prefix backend",
+    "build:frontend": "npm run build --prefix frontend",
+    "build": "npm run build:backend && npm run build:frontend",
+    "test": "npm test --prefix backend",
+    "db:migrate": "node database/migrate.mjs"
+  }
+}

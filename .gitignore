@@ -1,0 +1,8 @@
+node_modules/
+dist/
+/.amplify/
+backend/.env
+backend/.data/
+frontend/.env
+*.log
+.DS_Store

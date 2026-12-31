@@ -1,0 +1,27 @@
+{
+  "name": "careertrack",
+  "deploy": {
+    "install": "npm ci --include=dev --prefix backend && npm ci --include=dev --prefix frontend",
+    "build": "npx --yes @aws-amplifygen3/adapter-nodejs build --entrypoint backend/dist/server.js --route /api --static-dir frontend/dist",
+    "output_directory": ".amplify"
+  },
+  "routes": {
+    "/login": { "to": "/index.html" },
+    "/register": { "to": "/index.html" },
+    "/forgot-password": { "to": "/index.html" },
+    "/unauthorized": { "to": "/index.html" },
+    "/student": { "to": "/index.html" },
+    "/faculty": { "to": "/index.html" },
+    "/admin": { "to": "/index.html" },
+    "/internships": { "to": "/index.html" },
+    "/internships/*": { "to": "/index.html" },
+    "/applications": { "to": "/index.html" },
+    "/applications/*": { "to": "/index.html" },
+    "/documents": { "to": "/index.html" },
+    "/progress": { "to": "/index.html" },
+    "/notifications": { "to": "/index.html" },
+    "/reports": { "to": "/index.html" },
+    "/settings": { "to": "/index.html" }
+  },
+  "spa_fallback": "/index.html"
+}
